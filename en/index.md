@@ -64,9 +64,12 @@ I am a first-year master's student in the Itoyama Lab at the Institute of Scienc
 
 <section markdown="1">
 
-## Projects
+## Skills
 
-- **Reverb plug-in with RIR visualization** (personal project)<br>A convolution reverb plug-in that shows the room impulse response it applies.
+- **Programming**: Python (PyTorch)
+- **Machine learning**: training and evaluating deep learning models, multi-GPU training (DDP), self-supervised learning
+- **Acoustic signal processing**: sound source localization (MUSIC), room impulse response simulation
+- **Tools**: Git, Linux, LaTeX
 {: .res}
 
 </section>
@@ -77,6 +80,15 @@ I am a first-year master's student in the Itoyama Lab at the Institute of Scienc
 
 ### Captain, university futsal club
 Tokyo university futsal league champion and top scorer, 4th in the Kanto league, 3rd at the Kobe Cup
+
+</section>
+
+<section markdown="1">
+
+## Projects
+
+- **Reverb plug-in with RIR visualization** (personal project)<br>A convolution reverb plug-in that shows the room impulse response it applies.
+{: .res}
 
 </section>
 
