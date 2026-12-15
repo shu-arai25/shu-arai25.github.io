@@ -66,7 +66,7 @@ I am a first-year master's student in the Itoyama Lab at the Institute of Scienc
 
 ## Skills
 
-- **Languages**: Python
+- **Languages**: Python, MATLAB
 - **Machine learning**: designing, training and evaluating deep learning models in PyTorch; multi-GPU training (DDP)
 - **Domains**: acoustic signal processing, speech processing, sound source localization
 - **Environment**: Linux (experiments on GPU servers), Git / GitHub, LaTeX

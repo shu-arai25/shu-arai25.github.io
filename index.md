@@ -74,7 +74,7 @@ lang: ja
 
 ## スキル
 
-- **言語**：Python
+- **言語**：Python, MATLAB
 - **機械学習**：PyTorch による深層学習モデルの設計・学習・評価, 複数 GPU での学習（DDP）
 - **専門分野**：音響信号処理, 音声処理, 音源定位
 - **開発環境**：Linux（GPU サーバでの実験）, Git / GitHub, LaTeX
