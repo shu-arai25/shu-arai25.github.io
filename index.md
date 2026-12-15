@@ -72,13 +72,10 @@ lang: ja
 
 <section markdown="1">
 
-## スキル
+## 制作物
 
-- <span>機械学習</span><span>Python, PyTorch, マルチGPU学習（DDP）</span>
-- <span>音響信号処理</span><span>MUSIC 法による音源定位, 室内インパルス応答（RIR）シミュレーション</span>
-- <span>ツール</span><span>Git, Linux, LaTeX</span>
-- <span>個人制作</span><span>RIR を可視化できるリバーブプラグイン</span>
-{: .rows}
+- **RIR 可視化リバーブプラグイン**（個人制作）<br>畳み込みに使う室内インパルス応答（RIR）を、波形で確認しながら使えるリバーブプラグイン。
+{: .res}
 
 </section>
 

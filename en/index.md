@@ -64,13 +64,10 @@ I am a first-year master's student in the Itoyama Lab at the Institute of Scienc
 
 <section markdown="1">
 
-## Skills
+## Projects
 
-- <span>Machine learning</span><span>Python, PyTorch, multi-GPU training (DDP)</span>
-- <span>Signal processing</span><span>MUSIC localization, room impulse response (RIR) simulation</span>
-- <span>Tools</span><span>Git, Linux, LaTeX</span>
-- <span>Side project</span><span>A reverb plug-in that visualizes the room impulse response</span>
-{: .rows}
+- **Reverb plug-in with RIR visualization** (personal project)<br>A convolution reverb plug-in that shows the room impulse response it applies.
+{: .res}
 
 </section>
 
