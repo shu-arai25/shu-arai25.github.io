@@ -19,7 +19,7 @@ lang: en
 
 ## Biography
 
-I am a first-year master's student in the Itoyama Lab at the Institute of Science Tokyo. My research covers microphone-array signal processing and speech foundation models. I am interested both in technology that understands sound and in technology that creates and delivers it, with the aim of improving sound environments as a whole.
+I am a first-year master's student in the Itoyama Lab at the Institute of Science Tokyo. My research covers microphone-array signal processing and speech foundation models. More broadly, I am interested in everything to do with sound environments, from technology that understands sound to technology that creates and delivers it.
 
 <div class="cols" markdown="1">
 <div markdown="1">
